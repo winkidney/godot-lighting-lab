@@ -175,6 +175,10 @@ make video-records               # 把制作记录复制到 video/records/ (入�
 - **渲染**：Movie Maker 按项目视口尺寸录制，所以渲染期间用临时 `override.cfg` 设为 1920×1080，结束后自动删除。PNG 编码在 Godot 主线程上，单进程约 5–7 帧/秒；`JOBS=5` 并行时约 30 帧/秒（每个进程约需 1–1.5 GB 显存）。
 - **入库范围**：源码与 `video/records/` 入库；成片、帧、分章视频、旁白混音、字幕与封面图都可以由上面的命令重新生成，留在 `video/build/` (已忽略)。
 
+## 许可
+
+项目代码与场景以 [MIT](LICENSE) 许可发布。`video/fonts/` 中的 Z Labs Pixel 字体沿用 SIL OFL 1.1；用 Higgs Audio 生成的配音须保留上文的署名声明。
+
 ## 已知问题
 
 - **SDFGI 需要几帧收敛**；切换到 VoxelGI 时会在运行时烘焙一次，画面会卡顿片刻。
